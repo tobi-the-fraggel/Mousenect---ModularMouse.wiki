@@ -1,0 +1,1 @@
+You need to link the libary in the src/lib folder to your visual studio 2017. 🥇 
